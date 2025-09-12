@@ -77,4 +77,4 @@
 ### 🤝 Let’s connect
 - 🌐 Portfolio: https://adityaranaportfolio.azurewebsites.net  
 - 💼 LinkedIn: https://linkedin.com/in/adityarana14  
-- ✉️ Email: adityarana.us15@gmail.com
+- ✉️ Email: adityarana.us14@gmail.com
