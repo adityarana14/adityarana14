@@ -14,6 +14,10 @@
 
 ---
 
+### 🔄 Recent pull requests
+- [Fix: CMake target path on macOS](https://github.com/google/googletest/pull/4828/files) — Google/googleTest
+- [Fix: Made changes to enhance flexibility.](https://github.com/aseprite/aseprite/commit/6283d69707a756ce9776128ca0b9f039f3f6c0cf) — aseprite/aseprite
+
 ### 🚀 What I’m working on
 - **Grad Research Assistant — Stony Brook (OCM)**: Took **Banker’s Algorithm from textbook to production** to prevent GPU starvation; validated safety for **300+ concurrent processes**, smoothing queue spikes and boosting throughput by ~40%. Built **C# ASP.NET Core** microservices (gRPC → Python ML engine), plus **JWT** and **idempotent APIs**. <!--  [oai_citation:0‡AdityaRanaSFTENG.pdf](file-service://file-FNMd4ywYxMm7Qs8u9Z9ywt) -->
 - **ACNS 2026 Conference Website** — C#, **Blazor WebAssembly**, .NET on **Azure** (App Service, Functions, Storage, Service Bus). <a href="https://acns-conference2026.azurewebsites.net/">Live</a> <!--  [oai_citation:1‡AdityaRanaSFTENG.pdf](file-service://file-FNMd4ywYxMm7Qs8u9Z9ywt) -->
