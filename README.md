@@ -8,16 +8,18 @@
 <p align="center">
   <a href="https://adityaranaportfolio.azurewebsites.net"><img src="https://img.shields.io/badge/Portfolio-azure?logo=microsoftazure&logoColor=white" /></a>
   <a href="https://linkedin.com/in/adityarana14"><img src="https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:adityarana.us15@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-success" /></a>
+  <a href="mailto:adityarana.us14@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-success" /></a>
   <a href="https://github.com/adityarana14"><img src="https://img.shields.io/github/followers/adityarana14?label=Follow&style=social" /></a>
 </p>
 
 ---
 
 ### 🚀 What I’m working on
-- **Grad Research Assistant — Stony Brook University (OCM)**: took **Banker’s Algorithm from textbook to production** to prevent GPU starvation; validated safety for **300+ concurrent processes**, smoothing queue spikes and boosting throughput by **~40%**. Built **C# ASP.NET Core** microservices (gRPC to a Python ML engine), added safe-query guards, **JWT** session handling, and **idempotent APIs**. <!--  [oai_citation:1‡AdityaRanaSFTENG.pdf](file-service://file-FNMd4ywYxMm7Qs8u9Z9ywt) -->
-- **ACNS 2026 Conference Website** — C#, **Blazor WebAssembly**, .NET on **Azure** (App Service, Functions, Storage, Service Bus) for event-driven content. <a href="https://acns-conference2026.azurewebsites.net/">Live</a> <!--  [oai_citation:2‡AdityaRanaSFTENG.pdf](file-service://file-FNMd4ywYxMm7Qs8u9Z9ywt) -->
-
+- **Grad Research Assistant — Stony Brook (OCM)**: Took **Banker’s Algorithm from textbook to production** to prevent GPU starvation; validated safety for **300+ concurrent processes**, smoothing queue spikes and boosting throughput by ~40%. Built **C# ASP.NET Core** microservices (gRPC → Python ML engine), plus **JWT** and **idempotent APIs**. <!--  [oai_citation:0‡AdityaRanaSFTENG.pdf](file-service://file-FNMd4ywYxMm7Qs8u9Z9ywt) -->
+- **ACNS 2026 Conference Website** — C#, **Blazor WebAssembly**, .NET on **Azure** (App Service, Functions, Storage, Service Bus). <a href="https://acns-conference2026.azurewebsites.net/">Live</a> <!--  [oai_citation:1‡AdityaRanaSFTENG.pdf](file-service://file-FNMd4ywYxMm7Qs8u9Z9ywt) -->
+- **Interview Achiever (Python/Flask)** — scaling a quiz platform with **PostgreSQL** + REST APIs; >120 MCQs, reusable modules, Linux deploy. <!--  [oai_citation:2‡AdityaRanaSFTENG.pdf](file-service://file-FNMd4ywYxMm7Qs8u9Z9ywt) -->
+- **Java/Spring Boot microservice (WIP)** — hardening a template REST service (JWT auth, PostgreSQL, Docker) to showcase Java back-end chops. 
+  
 ### 🛠️ Previously
 - **Software Engineer — Dover Corporation (2021–2023)**: shipped/operated a cloud-native 3D-scanning SaaS on **ASP.NET Core + Azure Service Fabric**. 
   - **Blue/green + canary** on AKS (Jenkins): release time **30 min → <2 min**, zero-downtime rollouts.  
@@ -26,7 +28,9 @@
   - Hardened reliability with **retry/backoff, circuit breakers, backpressure, graceful degradation**, and **RBAC**. <!--  [oai_citation:3‡AdityaRanaSFTENG.pdf](file-service://file-FNMd4ywYxMm7Qs8u9Z9ywt) -->
 
 ### 🌱 Interests & focus
-- Production ML infra • reliable distributed systems • scheduling/fairness • API design & platform DX.
+- Production ML infra & scheduling/fairness (Python ↔ C# services)
+- **Python back-ends** (Flask), data tooling, API design
+- **Java/Spring Boot microservices**, reliability patterns (idempotency, backpressure, circuit breakers)
 
 ---
 
