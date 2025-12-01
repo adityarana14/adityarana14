@@ -1,6 +1,6 @@
 <!-- Roles, dates, projects verified from resume →  [oai_citation:0‡AdityaRanaSFTENG.pdf](file-service://file-FNMd4ywYxMm7Qs8u9Z9ywt) -->
 
-<h1 align="center">Hi, I'm Aditya Rana 👋</h1>
+<h1 align="center">Hi, I'm Aditya Rana</h1>
 <p align="center">
   Software Engineer • M.S. Data Science @ Stony Brook • Distributed systems & ML-backed services
 </p>
